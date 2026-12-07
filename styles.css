@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f5ef;
+  color: #173a2f;
+  min-height: 100vh;
+}
+
+
+.navbar {
+  background-color: #1b4032;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 28px;
+}
+
+.brand {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.nav-link {
+  font-size: 15px;
+  font-weight: 500;
+  
+}
+a{
+  color:#dcd6f6;
+}
+
+
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 32px 24px 40px;
+}
+
+
+.welcome h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #123328;
+  margin-bottom: 6px;
+}
+
+.welcome p {
+  font-size: 18px;
+  color: #1b4032;
+}
+
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 28px 0;
+}
+
+.stat-card {
+  border-radius: 12px;
+  padding: 18px 20px 22px;
+  color: #123328;
+}
+
+.stat-card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.stat-value {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.stat-green {
+  background-color: #c0e9d5;
+}
+
+.stat-peach {
+  background-color: #f8d6bf;
+}
+
+.stat-purple {
+  background-color: #dcd6f6;
+}
+
+.tasks-card {
+  background-color: #ffffff;
+  border: 1px solid #e3e6dc;
+  border-radius: 12px;
+  padding: 20px 16px 8px;
+}
+
+.tasks-card h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #123328;
+  margin: 0 8px 14px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+thead tr {
+  background-color: #e0f3e8;
+}
+
+th {
+  text-align: left;
+  font-weight: 700;
+  color: #123328;
+  padding: 12px 16px;
+}
+
+td {
+  text-align: left;
+  padding: 14px 16px;
+  color: #1f2d28;
+  border-bottom: 1px solid #e6e9e2;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+th:nth-child(1),
+td:nth-child(1) {
+  width: 50%;
+}
+
+th:nth-child(2),
+td:nth-child(2) {
+  width: 30%;
+}
+
+th:nth-child(3),
+td:nth-child(3) {
+  width: 20%;
+}
+@media (max-width: 760px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    padding: 12px 18px;
+  }
+
+  .welcome h1 {
+    font-size: 28px;
+  }
+}
